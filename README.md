@@ -18,7 +18,7 @@ Desarrollador **full stack** y de **videojuegos** desde Panamá 🇵🇦. Constr
 
 ## 🚀 En qué ando
 
-- **freecad-topografia** — addon open source para FreeCAD (LGPL-2.1) para trabajo de topografía.
+- [**freecad-topografia**](https://github.com/Ricky06202/freecad-topografia) — addon open source para FreeCAD (LGPL-2.1) para trabajo de topografía.
 - **RS Academy** — plataforma educativa con lecciones interactivas ([academy.rsanjur.com](https://academy.rsanjur.com)).
 - **RS Brain** — memoria compartida en la nube para mis agentes de IA, sobre Cloudflare Workers.
 - **RS Maker** — piezas paramétricas para impresión 3D generadas con agentes de IA.
